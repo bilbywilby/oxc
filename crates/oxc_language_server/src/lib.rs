@@ -11,7 +11,6 @@ mod utils;
 mod worker;
 
 pub use crate::backend::Backend;
-pub use crate::linter::ServerLinter;
-pub use crate::worker::WorkspaceWorker;
+pub use crate::tool::{Tool, ToolBuilder, ToolRestartChanges, ToolShutdownChanges};
 
 pub type ConcurrentHashMap<K, V> = papaya::HashMap<K, V, FxBuildHasher>;
